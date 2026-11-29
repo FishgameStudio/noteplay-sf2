@@ -1,0 +1,9 @@
+[package]
+name = "noteplay-sf2"
+version = "0.1.0"
+edition = "2024"
+description = "noteplay-sf2 is a part of the crate noteplay."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
