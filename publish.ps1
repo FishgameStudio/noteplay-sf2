@@ -1,6 +1,6 @@
 function Publish-WithRetry {
     $maxRetries = 100
-    $delaySeconds = 1
+    $delaySeconds = 3
     $attempt = 0
 
     while ($attempt -le $maxRetries) {
