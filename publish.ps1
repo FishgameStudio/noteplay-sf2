@@ -5,7 +5,7 @@ function Publish-WithRetry {
 
     while ($attempt -le $maxRetries) {
         Write-Host "`nAttempt $attempt of $maxRetries : cargo publish --registry crates-io --all-features"
-        cargo publish --registry crates-io --all-features
+        cargo publish --registry crates-io --all-features -vv
         if ($LASTEXITCODE -eq 0) {
             Write-Host "✅ Publish succeeded!"
             return
